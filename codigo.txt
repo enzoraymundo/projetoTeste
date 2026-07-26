@@ -4,3 +4,5 @@ Esse é um arquivo para testar as funcionalidades do git
 essa é uma versão nova do projeto
 
 essa alteração é de outra branch
+
+agora ela ja foi testada e vai ser colocada em producao para a branch principal
